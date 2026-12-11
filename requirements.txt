@@ -1,0 +1,13 @@
+# Minimal working environment for the AIRWISE dataset-generation scripts.
+# Python >= 3.10 required (the scripts use modern type-hint syntax).
+#
+# Install into a fresh virtual environment:
+#     python -m venv .venv
+#     .venv/bin/pip install -r requirements.txt        (Linux/macOS)
+#     .venv\Scripts\pip install -r requirements.txt    (Windows)
+#
+# pandas >= 2.2 is required (the LLM generators use groupby.apply(include_groups=False)).
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+openpyxl>=3.1
